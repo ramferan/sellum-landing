@@ -64,3 +64,6 @@ Puntos clave:
 ---
 
 *KaloSnap — SELLUM 2026. Maximizar ROI mediante automatización inteligente.*
+
+
+- **Validación Acotada:** Prohibido ejecutar `npm run build` o `npm run lint` global (`prettier --check .`, `eslint .`) de forma rutinaria tras pequeñas ediciones para evitar atascos. Usa verificación acotada por archivo o chequeos rápidos (`tsc --noEmit` / `svelte-check`). El build y linting global corresponden a CI/CD o solicitudes explícitas del usuario.

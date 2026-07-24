@@ -82,3 +82,6 @@ This document defines coding standards for any developer or AI agent working on 
 17. **On-Demand Merges Only (Branching & Merging)**: Publish all changes to dedicated feature or fix branches (`feat/...` or `fix/...`). Never automatically merge into primary branches (`devel`, `main`, or `master`); merges into primary branches must be explicitly requested by the user.
 18. **Structured Planning Workflow (Planning Flow)**: Maintain the practice of creating structured plan files in the `plans/` folder prior to executing complex tasks, enabling user review, design validation, and collaborative refinement.
 
+
+
+39. **Scoped Verification & Fast Checks (Lint & Test Avoidance)**: Do NOT execute full project-wide linting commands (such as `npm run lint`, `prettier --check .`, or `eslint .`) or long test suites as a mandatory routine step after editing files. Full codebase scans cause multi-minute delays and agent execution hangs. For routine verification during development, lint only the specific files modified (e.g., `npx eslint path/to/file` or `npx prettier --check path/to/file`) or use fast type-checking (`npm run check` or `tsc --noEmit`). Reserve full project-wide linting and comprehensive test suites for CI/CD pipelines or explicit user requests.
