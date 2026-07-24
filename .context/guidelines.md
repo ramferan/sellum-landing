@@ -68,10 +68,17 @@ This document defines coding standards for any developer or AI agent working on 
 
 13. **Error Isolation**: Never use empty `catch {}`. Wrap external integrations (Formspree) in proper error handling.
 
-14. **File Naming**:
+15. **File Naming**:
     - Components: `PascalCase.astro`
     - Layouts: `PascalCase.astro`
     - i18n files: `language-code.json` (lowercase)
     - Pages: lowercase with `index.astro` pattern
 
-15. **Build Check**: Always run `astro build` before pushing to verify no compilation errors.
+---
+
+## V. Workflow & Git Rules
+
+16. **Routine Build Avoidance (Build Verification)**: Do NOT execute `astro build` (or `npm run build`) as a mandatory step after routine tasks to prevent unnecessary multi-minute delays. Perform local production builds ONLY if remote GitHub/GitLab Actions fail or if explicitly requested by the user. Use fast type-checking (`tsc --noEmit`) for routine verification.
+17. **On-Demand Merges Only (Branching & Merging)**: Publish all changes to dedicated feature or fix branches (`feat/...` or `fix/...`). Never automatically merge into primary branches (`devel`, `main`, or `master`); merges into primary branches must be explicitly requested by the user.
+18. **Structured Planning Workflow (Planning Flow)**: Maintain the practice of creating structured plan files in the `plans/` folder prior to executing complex tasks, enabling user review, design validation, and collaborative refinement.
+
