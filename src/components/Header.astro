@@ -8,7 +8,7 @@ const isNebula = variant === 'nebula';
 const isCotaCero = variant === 'cotacero';
 const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : isCotaCero ? 'Cota Cero' : 'Nebula';
 const navLinks = isSellum
-  ? [{label:'KaloSnap',url:'https://kalosnap.sellumlabs.com'},{label:'Nebula',url:'https://nebula.sellumlabs.com'},{label:'Cota Cero',url:'/cotacero/'},{label:'Belleza',url:'https://bellezaadiario.com'},{label:'Compliance AI',url:'#'},{label:'Sendify',url:'#'}]
+  ? [{label:'KaloSnap',url:'https://kalosnap.sellumlabs.com'},{label:'Nebula',url:'https://nebula.sellumlabs.com'},{label:'Cota Cero',url:'https://cotacero.sellumlabs.com'},{label:'Belleza',url:'https://bellezaadiario.com'},{label:'Compliance AI',url:'#'},{label:'Sendify',url:'#'}]
   : isKalosnap
     ? [{label:t.kalosnap?.nav_journal||'Diario',url:'#analisis'},{label:t.kalosnap?.nav_analysis||'Análisis',url:'#modulos'},{label:t.kalosnap?.nav_science||'Balance',url:'#balance'}]
     : isCotaCero
