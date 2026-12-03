@@ -5,7 +5,10 @@
   },
   "nav": {
     "contact": "Contacto",
-    "lang_en": "EN", "lang_es": "ES", "lang_pt": "PT", "lang_fr": "FR"
+    "lang_en": "EN",
+    "lang_es": "ES",
+    "lang_pt": "PT",
+    "lang_fr": "FR"
   },
   "hero": {
     "tag": "ESTUDIO DE SOFTWARE",
@@ -75,7 +78,7 @@
     "title": "KaloSnap | El Diario Nutricional para Gente Ocupada",
     "description": "Registra tus comidas en un segundo con una sola foto.",
     "hero_tag": "EL DIARIO NUTRICIONAL PARA GENTE OCUPADA",
-    "hero_sub": "Registra tus comidas en un segundo con una sola foto. Sin pesar alimentos, sin registros infinitos, sin complicaciones.",
+    "hero_sub": "Registra tus comidas en segundos con una foto o nota de voz. Calorías, proteínas y semáforo de intolerancias sin complicaciones.",
     "cta": "Probar KaloSnap",
     "view_science": "Ver Ciencia",
     "section_title": "Adiós a las listas infinitas",
@@ -84,8 +87,8 @@
     "module1_desc": "Captura tu plato y deja que la tecnología haga el trabajo sucio. Reconocimiento inmediato de cualquier tipo de cocina.",
     "module2_title": "Tu Meta sin Esclavitudes",
     "module2_desc": "Olvídate de obsesionarte con cada gramo. Establece tu objetivo y deja que KaloSnap se encargue del resto. Resultados reales sin estrés.",
-    "module3_title": "Historial Inteligente",
-    "module3_desc": "Resúmenes editoriales semanales que transforman datos brutos en información biológica procesable. Tu salud, curada.",
+    "module3_title": "Semáforo Digestivo e Informes",
+    "module3_desc": "Vigila histamina, lactosa, gluten o FODMAP en cada plato, registra síntomas por voz y recibe informes semanales de hábitos.",
     "chart_title": "Tu Balance Diario",
     "chart_desc": "Una forma visual y relajada de ver cómo se alinean tus comidas con tus objetivos biológicos, sin obsesiones.",
     "chart_progress": "Progreso de Hoy",

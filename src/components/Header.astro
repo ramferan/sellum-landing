@@ -15,8 +15,11 @@ const navLinks = isSellum
 
 <header class="w-full top-0 border-b border-surface-variant dark:border-on-tertiary-fixed-variant bg-background dark:bg-background z-50 sticky">
 <nav class="flex justify-between items-center px-margin-desktop py-unit max-w-container-max mx-auto">
-  <a href={isSellum ? '/' : '/'} class="font-display-lg text-headline-md font-bold text-primary dark:text-on-primary-fixed cursor-pointer">
-    {brandName}
+  <a href="/" class="inline-flex items-center gap-2.5 font-display-lg text-headline-md font-bold text-primary dark:text-on-primary-fixed cursor-pointer">
+    {isKalosnap && (
+      <img src="/kalosnap-logo.svg" alt="KaloSnap" width="28" height="28" class="w-7 h-7 rounded-lg shrink-0" />
+    )}
+    <span>{brandName}</span>
   </a>
   <div class="hidden md:flex items-center gap-gutter">
     {navLinks.slice(0, isSellum ? 6 : 3).map(link => (
