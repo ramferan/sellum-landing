@@ -9,7 +9,7 @@ const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : 'Nebula';
 const navLinks = isSellum
   ? [{label:'KaloSnap',url:'https://kalosnap.sellumlabs.com'},{label:'Nebula',url:'https://nebula.sellumlabs.com'},{label:'Belleza',url:'https://bellezaadiario.com'},{label:'Compliance AI',url:'#'},{label:'Sendify',url:'#'},{label:'Uptime Pyme',url:'#'}]
   : isKalosnap
-    ? [{label:t.kalosnap?.nav_journal||'Journal',url:'#'},{label:t.kalosnap?.nav_analysis||'Analysis',url:'#'},{label:t.kalosnap?.nav_science||'Science',url:'#'}]
+    ? [{label:t.kalosnap?.nav_journal||'Diario',url:'#analisis'},{label:t.kalosnap?.nav_analysis||'Análisis',url:'#modulos'},{label:t.kalosnap?.nav_science||'Balance',url:'#balance'}]
     : [{label:'Features',url:'#features'},{label:'Performance',url:'#metrics'},{label:'Markets',url:'#coverage'}];
 ---
 

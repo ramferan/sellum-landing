@@ -93,7 +93,11 @@
     "chart_desc": "A visual, stress-free way to see how your meals align with your biological goals, without the obsession.",
     "chart_progress": "Today's Progress",
     "bottom_cta": "Begin your journey towards nutritional clarity.",
-    "system_init": "SYSTEM_INIT: READY"
+    "system_init": "SYSTEM_INIT: READY",
+    "hero_headline": "Clear nutrition, without obsession.",
+    "nav_journal": "Journal",
+    "nav_analysis": "Analysis",
+    "nav_science": "Balance"
   },
   "nebula": {
     "title": "Nebula | Trading Intelligence",
