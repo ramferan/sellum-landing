@@ -17,7 +17,7 @@
   },
   "portfolio": {
     "title": "Portfolio",
-    "label": "PROJECTS 01-06",
+    "label": "PROJECTS 01-07",
     "explore": "EXPLORE"
   },
   "projects": [
@@ -30,6 +30,11 @@
       "name": "Nebula",
       "desc": "Weekly trading signals powered by Deep Learning LSTM models and macro regime analysis. More information, less noise.",
       "url": "https://nebula.sellumlabs.com"
+    },
+    {
+      "name": "Cota Cero",
+      "desc": "Visual documentaries on geology, engineering and history crafted with technical plates and rigorous storytelling.",
+      "url": "/cotacero/en/"
     },
     {
       "name": "Belleza a Diario",
@@ -97,7 +102,18 @@
     "hero_headline": "Clear nutrition, without obsession.",
     "nav_journal": "Journal",
     "nav_analysis": "Analysis",
-    "nav_science": "Balance"
+    "nav_science": "Balance",
+    "intol_tag": "DIGESTIVE PATTERNS · ZERO ADS",
+    "intol_title": "Uncover what upsets your stomach across meals and symptoms.",
+    "intol_desc": "Every meal checks histamine, gluten, lactose, and FODMAPs and pairs it with your voice symptom log. KaloSnap spots repeating patterns automatically — free to start with 20 credits and zero ads.",
+    "no_ads_badge": "0 ads · 20 free credits to start",
+    "pat_badge": "PATTERN DETECTED · 14 DAYS",
+    "pat_finding": "Bloating after high histamine",
+    "pat_sub": "4 of 5 episodes · logged by voice",
+    "pat_row1": "High histamine",
+    "pat_row2": "Lactose",
+    "pat_row3": "Gluten",
+    "pat_foot": "Histamine · Gluten · Lactose · FODMAP"
   },
   "nebula": {
     "title": "Nebula | Trading Intelligence",
@@ -140,5 +156,37 @@
     "nav_markets": "Markets",
     "nav_contact": "Contact",
     "footer_tagline": "Trading intelligence platform. A SELLUM Software Studio product."
+  },
+  "cotacero": {
+    "title": "Cota Cero | Geology, Engineering & History",
+    "description": "Visual documentaries exploring how geology, human ingenuity and territory shape the world beneath our feet.",
+    "hero_tag": "DOCUMENTARY SERIES · YOUTUBE & INSTAGRAM",
+    "hero_title": "Cota Cero",
+    "hero_sub": "Editorial documentaries on geology, engineering and history. Technical plates, maps and rigorous narration explaining <strong>why the ground beneath us behaves as it does</strong>.",
+    "cta_youtube": "Watch on YouTube",
+    "cta_instagram": "Follow on Instagram",
+    "nav_pillars": "Approach",
+    "nav_episodes": "Episodes",
+    "nav_channels": "Channels",
+    "section_pillars_tag": "THREE PILLARS",
+    "section_pillars_title": "Not just what happens, but why it happens.",
+    "section_pillars_desc": "Every episode connects physical laws, engineering works and territorial history without filler or hype.",
+    "pillar1_title": "Natural design",
+    "pillar1_desc": "Sedimentary basins, aquifers and physical laws explained as coherent internal systems.",
+    "pillar1_metric": "Geology & territory",
+    "pillar2_title": "Human ingenuity",
+    "pillar2_desc": "How engineering has understood and harnessed those systems from medieval qanats to modern TBMs.",
+    "pillar2_metric": "Engineering & history",
+    "pillar3_title": "Consequences",
+    "pillar3_desc": "What happens technically and ecologically when we cross an invisible boundary underground.",
+    "pillar3_metric": "Real impact",
+    "section_ep_tag": "EPISODE 001",
+    "section_ep_title": "Beneath Madrid: 300 km of tunnels and a salt trap",
+    "section_ep_desc": "Why the city bored highways 60 meters underground without shifting a paving stone, while a single eastern tunnel triggered 73 demolitions.",
+    "ep_badge": "27 MIN · YOUTUBE PREMIERE",
+    "section_cta_tag": "OFFICIAL CHANNELS",
+    "section_cta_title": "Earth & engineering science in editorial form.",
+    "section_cta_desc": "Full episodes on YouTube and vertical stories on Instagram (@cotacero.doc).",
+    "footer_tagline": "Geology, engineering and history documentaries."
   }
 }

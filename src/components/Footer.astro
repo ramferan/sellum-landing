@@ -1,11 +1,12 @@
 ---
-interface Props { lang: string; t: any; variant?: 'sellum' | 'kalosnap' | 'nebula'; }
+interface Props { lang: string; t: any; variant?: 'sellum' | 'kalosnap' | 'nebula' | 'cotacero'; }
 const { lang, t, variant = 'sellum' } = Astro.props;
 const isSellum = variant === 'sellum';
 const isKalosnap = variant === 'kalosnap';
 const isNebula = variant === 'nebula';
+const isCotaCero = variant === 'cotacero';
 const year = 2026;
-const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : 'Nebula';
+const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : isCotaCero ? 'Cota Cero' : 'Nebula';
 const privacyPath = isSellum
   ? `${lang === 'en' ? '/privacy/' : '/privacy/' + lang + '/'}`
   : '#';
@@ -16,11 +17,13 @@ const tagline = isSellum
   ? (lang === 'en' ? 'Software studio crafting minimalist tools for complex ecosystems.' : lang === 'pt' ? 'Estúdio de software criando ferramentas minimalistas para ecossistemas complexos.' : lang === 'fr' ? 'Studio logiciel créant des outils minimalistes pour des écosystèmes complexes.' : 'Estudio de software creando herramientas minimalistas para ecosistemas complejos.')
   : isKalosnap
     ? (lang === 'en' ? 'Nutrition tracking, simplified.' : lang === 'pt' ? 'Monitoramento nutricional, simplificado.' : lang === 'fr' ? 'Suivi nutritionnel, simplifié.' : 'Registro nutricional, simplificado.')
-    : (lang === 'en' ? 'Trading intelligence platform.' : lang === 'pt' ? 'Plataforma de inteligência de trading.' : lang === 'fr' ? 'Plateforme d\'intelligence de trading.' : 'Plataforma de inteligencia de trading.');
-const productLabel = isSellum ? 'SELLUM Software Studio' : isKalosnap ? 'KaloSnap' : 'Nebula';
-const productSuffix = isNebula ? ' A SELLUM Software Studio product.' : '';
+    : isCotaCero
+      ? (t.cotacero?.footer_tagline || 'Divulgación de geología, ingeniería e historia.')
+      : (lang === 'en' ? 'Trading intelligence platform.' : lang === 'pt' ? 'Plataforma de inteligência de trading.' : lang === 'fr' ? 'Plateforme d\'intelligence de trading.' : 'Plataforma de inteligencia de trading.');
+const productLabel = isSellum ? 'SELLUM Software Studio' : isKalosnap ? 'KaloSnap' : isCotaCero ? 'Cota Cero' : 'Nebula';
+const productSuffix = (isNebula || isCotaCero) ? ' A SELLUM Software Studio project.' : '';
 const copyrightSuffix = isSellum ? '. All rights reserved.' : isKalosnap ? '. All rights reserved.' : '. All rights reserved. Built by SELLUM Software Studio.';
-const email = isSellum ? 'info@sellumlabs.com' : 'info@sellumlabs.com';
+const email = isCotaCero ? 'cotacero@sellumlabs.com' : 'info@sellumlabs.com';
 ---
 
 <footer class="w-full border-t border-surface-variant bg-[#f5f5f5]">

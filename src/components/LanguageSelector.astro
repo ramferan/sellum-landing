@@ -1,7 +1,7 @@
 ---
 interface Props {
   lang: string;
-  variant?: 'sellum' | 'kalosnap' | 'nebula';
+  variant?: 'sellum' | 'kalosnap' | 'nebula' | 'cotacero';
 }
 const { lang, variant = 'sellum' } = Astro.props;
 const langs = ['en', 'es', 'pt', 'fr'];
@@ -10,6 +10,7 @@ const paths: Record<string, Record<string, string>> = {
   sellum: { en: '/en/', es: '/', pt: '/pt/', fr: '/fr/' },
   kalosnap: { en: '/kalosnap/en/', es: '/kalosnap/', pt: '/kalosnap/pt/', fr: '/kalosnap/fr/' },
   nebula: { en: '/nebula/en/', es: '/nebula/', pt: '/nebula/pt/', fr: '/nebula/fr/' },
+  cotacero: { en: '/cotacero/en/', es: '/cotacero/', pt: '/cotacero/pt/', fr: '/cotacero/fr/' },
 };
 const basePath = paths[variant];
 const cls = variant === 'kalosnap' ? 'font-label-md text-label-md' : 'font-label-caps text-label-caps text-xs';
@@ -41,10 +42,12 @@ document.querySelectorAll('[hreflang]').forEach(function(el) {
       var path = window.location.pathname;
       var isK = path.indexOf('/kalosnap') === 0;
       var isN = path.indexOf('/nebula') === 0;
+      var isC = path.indexOf('/cotacero') === 0;
       var sellum = { en: '/en/', es: '/', pt: '/pt/', fr: '/fr/' };
       var kalosnap = { en: '/kalosnap/en/', es: '/kalosnap/', pt: '/kalosnap/pt/', fr: '/kalosnap/fr/' };
       var nebula = { en: '/nebula/en/', es: '/nebula/', pt: '/nebula/pt/', fr: '/nebula/fr/' };
-      var m = isK ? kalosnap : isN ? nebula : sellum;
+      var cotacero = { en: '/cotacero/en/', es: '/cotacero/', pt: '/cotacero/pt/', fr: '/cotacero/fr/' };
+      var m = isK ? kalosnap : isN ? nebula : isC ? cotacero : sellum;
       window.location.href = m[stored] || '/';
     }
   }

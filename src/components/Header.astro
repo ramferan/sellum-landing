@@ -1,16 +1,19 @@
 ---
 import LanguageSelector from './LanguageSelector.astro';
-interface Props { lang: string; t: any; variant?: 'sellum' | 'kalosnap' | 'nebula'; ctaUrl?: string; }
+interface Props { lang: string; t: any; variant?: 'sellum' | 'kalosnap' | 'nebula' | 'cotacero'; ctaUrl?: string; }
 const { lang, t, variant = 'sellum', ctaUrl } = Astro.props;
 const isSellum = variant === 'sellum';
 const isKalosnap = variant === 'kalosnap';
 const isNebula = variant === 'nebula';
-const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : 'Nebula';
+const isCotaCero = variant === 'cotacero';
+const brandName = isSellum ? 'SELLUM' : isKalosnap ? 'KaloSnap' : isCotaCero ? 'Cota Cero' : 'Nebula';
 const navLinks = isSellum
-  ? [{label:'KaloSnap',url:'https://kalosnap.sellumlabs.com'},{label:'Nebula',url:'https://nebula.sellumlabs.com'},{label:'Belleza',url:'https://bellezaadiario.com'},{label:'Compliance AI',url:'#'},{label:'Sendify',url:'#'},{label:'Uptime Pyme',url:'#'}]
+  ? [{label:'KaloSnap',url:'https://kalosnap.sellumlabs.com'},{label:'Nebula',url:'https://nebula.sellumlabs.com'},{label:'Cota Cero',url:'/cotacero/'},{label:'Belleza',url:'https://bellezaadiario.com'},{label:'Compliance AI',url:'#'},{label:'Sendify',url:'#'}]
   : isKalosnap
     ? [{label:t.kalosnap?.nav_journal||'Diario',url:'#analisis'},{label:t.kalosnap?.nav_analysis||'Análisis',url:'#modulos'},{label:t.kalosnap?.nav_science||'Balance',url:'#balance'}]
-    : [{label:'Features',url:'#features'},{label:'Performance',url:'#metrics'},{label:'Markets',url:'#coverage'}];
+    : isCotaCero
+      ? [{label:t.cotacero?.nav_pillars||'Enfoque',url:'#pillars'},{label:t.cotacero?.nav_episodes||'Episodios',url:'#episodes'},{label:t.cotacero?.nav_channels||'Canales',url:'#channels'}]
+      : [{label:'Features',url:'#features'},{label:'Performance',url:'#metrics'},{label:'Markets',url:'#coverage'}];
 ---
 
 <header class="w-full top-0 border-b border-surface-variant dark:border-on-tertiary-fixed-variant bg-background dark:bg-background z-50 sticky">
@@ -18,6 +21,9 @@ const navLinks = isSellum
   <a href="/" class="inline-flex items-center gap-2.5 font-display-lg text-headline-md font-bold text-primary dark:text-on-primary-fixed cursor-pointer">
     {isKalosnap && (
       <img src="/kalosnap-logo.svg" alt="KaloSnap" width="28" height="28" class="w-7 h-7 rounded-lg shrink-0" />
+    )}
+    {isCotaCero && (
+      <img src="/cotacero-logo.jpg" alt="Cota Cero" width="28" height="28" class="w-7 h-7 rounded-full shrink-0 object-cover" />
     )}
     <span>{brandName}</span>
   </a>
@@ -31,8 +37,8 @@ const navLinks = isSellum
     {isSellum ? (
       <a href="#contact" class="font-label-caps text-label-caps text-primary cursor-pointer hover:underline border border-primary px-4 py-2 inline-block">{t.nav.contact}</a>
     ) : (
-      <a href={ctaUrl || '#'} class="bg-accent text-on-accent px-6 py-2 font-label-md text-label-md uppercase tracking-wider hover:bg-accent-hover transition-all cursor-pointer inline-block">
-        {isNebula ? 'Dashboard' : (t.kalosnap?.cta || 'Try KaloSnap')}
+      <a href={ctaUrl || '#'} target={isCotaCero ? '_blank' : undefined} rel={isCotaCero ? 'noopener noreferrer' : undefined} class="bg-accent text-on-accent px-6 py-2 font-label-md text-label-md uppercase tracking-wider hover:bg-accent-hover transition-all cursor-pointer inline-block">
+        {isNebula ? 'Dashboard' : isCotaCero ? (t.cotacero?.cta_youtube || 'YouTube') : (t.kalosnap?.cta || 'Try KaloSnap')}
       </a>
     )}
   </div>

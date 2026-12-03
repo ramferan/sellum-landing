@@ -17,7 +17,7 @@
   },
   "portfolio": {
     "title": "Portafolio",
-    "label": "PROYECTOS 01-06",
+    "label": "PROYECTOS 01-07",
     "explore": "EXPLORAR"
   },
   "projects": [
@@ -30,6 +30,11 @@
       "name": "Nebula",
       "desc": "Señales de trading semanales impulsadas por modelos Deep Learning LSTM y análisis de régimen macro. Más información, menos ruido.",
       "url": "https://nebula.sellumlabs.com"
+    },
+    {
+      "name": "Cota Cero",
+      "desc": "Documentales visuales de geología, ingeniería e historia producidos con láminas técnicas y narración rigurosa.",
+      "url": "/cotacero/"
     },
     {
       "name": "Belleza a Diario",
@@ -97,7 +102,18 @@
     "hero_headline": "Nutrición clara, sin obsesiones.",
     "nav_journal": "Diario",
     "nav_analysis": "Análisis",
-    "nav_science": "Balance"
+    "nav_science": "Balance",
+    "intol_tag": "PATRONES DIGESTIVOS · CERO ANUNCIOS",
+    "intol_title": "Descubre qué te sienta mal cruzando comidas y síntomas.",
+    "intol_desc": "Cada plato analiza histamina, gluten, lactosa y FODMAP y lo cruza con tus síntomas por voz. KaloSnap detecta patrones repetidos automáticamente — y empiezas gratis con 20 créditos, sin un solo anuncio.",
+    "no_ads_badge": "0 anuncios · 20 créditos gratis al empezar",
+    "pat_badge": "PATRÓN DETECTADO · 14 DÍAS",
+    "pat_finding": "Hinchazón tras histamina alta",
+    "pat_sub": "4 de 5 episodios · registrado por voz",
+    "pat_row1": "Histamina alta",
+    "pat_row2": "Lactosa",
+    "pat_row3": "Gluten",
+    "pat_foot": "Histamina · Gluten · Lactosa · FODMAP"
   },
   "nebula": {
     "title": "Nebula | Trading Intelligence",
@@ -140,5 +156,37 @@
     "nav_markets": "Mercados",
     "nav_contact": "Contacto",
     "footer_tagline": "Plataforma de inteligencia de trading. Un producto de SELLUM Software Studio."
+  },
+  "cotacero": {
+    "title": "Cota Cero | Geología, Ingeniería e Historia",
+    "description": "Documentales visuales sobre cómo la geología, el ingenio humano y el territorio explican el mundo bajo nuestros pies.",
+    "hero_tag": "DIVULGACIÓN DOCUMENTAL · YOUTUBE & INSTAGRAM",
+    "hero_title": "Cota Cero",
+    "hero_sub": "Documentales editoriales de geología, ingeniería e historia. Láminas técnicas, mapas y narración rigurosa para entender <strong>por qué ocurre lo que pisamos</strong>.",
+    "cta_youtube": "Ver en YouTube",
+    "cta_instagram": "Seguir en Instagram",
+    "nav_pillars": "Enfoque",
+    "nav_episodes": "Episodios",
+    "nav_channels": "Canales",
+    "section_pillars_tag": "TRES PILARES",
+    "section_pillars_title": "No solo qué ocurre, sino por qué ocurre.",
+    "section_pillars_desc": "Cada episodio cruza leyes físicas, obras humanas e historia del territorio sin relleno ni sensacionalismo.",
+    "pillar1_title": "Diseño natural",
+    "pillar1_desc": "Cuencas sedimentarias, acuíferos y leyes físicas explicadas como sistemas con lógica interna.",
+    "pillar1_metric": "Geología & territorio",
+    "pillar2_title": "Ingenio humano",
+    "pillar2_desc": "Cómo la ingeniería ha comprendido y aprovechado esos sistemas desde qanats medievales hasta tuneladoras.",
+    "pillar2_metric": "Técnica & historia",
+    "pillar3_title": "Consecuencias",
+    "pillar3_desc": "Qué sucede técnica y ecológicamente cuando cruzamos una frontera invisible del subsuelo.",
+    "pillar3_metric": "Impacto real",
+    "section_ep_tag": "EPISODIO 001",
+    "section_ep_title": "El subsuelo de Madrid: 300 km de túneles y una trampa de sal",
+    "section_ep_desc": "Por qué la capital excavó autopistas a 60 metros bajo tierra sin mover una baldosa y un solo túnel al este provocó 73 demoliciones en San Fernando de Henares.",
+    "ep_badge": "27 MIN · ESTRENO YOUTUBE",
+    "section_cta_tag": "CANALES OFICIALES",
+    "section_cta_title": "Ciencia del territorio en formato editorial.",
+    "section_cta_desc": "Episodios completos en YouTube y píldoras verticales en Instagram (@cotacero.doc).",
+    "footer_tagline": "Divulgación de geología, ingeniería e historia."
   }
 }

@@ -17,7 +17,7 @@
   },
   "portfolio": {
     "title": "Portfolio",
-    "label": "PROJETS 01-06",
+    "label": "PROJETS 01-07",
     "explore": "EXPLORER"
   },
   "projects": [
@@ -30,6 +30,11 @@
       "name": "Nebula",
       "desc": "Signaux de trading hebdomadaires propulsés par des modèles Deep Learning LSTM et l'analyse de régime macro. Plus d'information, moins de bruit.",
       "url": "https://nebula.sellumlabs.com"
+    },
+    {
+      "name": "Cota Cero",
+      "desc": "Documentaires visuels sur la géologie, l'ingénierie et l'histoire, alliant planches techniques et narration rigoureuse.",
+      "url": "/cotacero/fr/"
     },
     {
       "name": "Belleza a Diario",
@@ -78,7 +83,7 @@
     "title": "KaloSnap | Le Journal Nutritionnel pour Gens Occupés",
     "description": "Enregistrez vos repas en une seconde avec une seule photo.",
     "hero_tag": "LE JOURNAL NUTRITIONNEL POUR GENS OCCUPÉS",
-    "hero_sub": "Enregistrez vos repas en une seconde avec une seule photo. Sans balances, sans formulaires infinis, sans complications.",
+    "hero_sub": "Enregistrez vos repas en secondes par photo ou note vocale. Calories, protéines et feu tricolore d'intolérances sans prise de tête.",
     "cta": "Essayer KaloSnap",
     "view_science": "Voir la Science",
     "section_title": "Adieu aux Listes Infinies",
@@ -87,8 +92,8 @@
     "module1_desc": "Capturez votre assiette et laissez la technologie faire le travail. Reconnaissance immédiate de toute cuisine.",
     "module2_title": "Votre Objectif sans Contrainte",
     "module2_desc": "Arrêtez de vous obséder sur chaque gramme. Fixez votre objectif et laissez KaloSnap gérer le reste. Des résultats réels sans stress.",
-    "module3_title": "Historique Intelligent",
-    "module3_desc": "Résumés éditoriaux hebdomadaires qui transforment les données brutes en informations biologiques exploitables. Votre santé, organisée.",
+    "module3_title": "Feu Digestif & Rapports",
+    "module3_desc": "Surveillez histamine, lactose, gluten ou FODMAP sur chaque repas, notez vos symptômes à la voix et recevez des bilans hebdomadaires.",
     "chart_title": "Votre Équilibre Quotidien",
     "chart_desc": "Une façon visuelle et relaxée de voir comment vos repas s'alignent avec vos objectifs biologiques, sans obsession.",
     "chart_progress": "Progrès d'Aujourd'hui",
@@ -97,7 +102,18 @@
     "hero_headline": "Nutrition claire, sans obsession.",
     "nav_journal": "Journal",
     "nav_analysis": "Analyse",
-    "nav_science": "Équilibre"
+    "nav_science": "Équilibre",
+    "intol_tag": "SCHÉMAS DIGESTIFS · ZÉRO PUB",
+    "intol_title": "Découvrez ce qui vous pèse en croisant repas et symptômes.",
+    "intol_desc": "Chaque assiette analyse histamine, gluten, lactose et FODMAP et le croise avec vos symptômes vocaux. KaloSnap repère les schémas récurrents — 20 crédits offerts, zéro publicité.",
+    "no_ads_badge": "0 publicité · 20 crédits offerts au départ",
+    "pat_badge": "SCHÉMA DÉTECTÉ · 14 JOURS",
+    "pat_finding": "Ballonnements après histamine élevée",
+    "pat_sub": "4 épisodes sur 5 · notés à la voix",
+    "pat_row1": "Histamine élevée",
+    "pat_row2": "Lactose",
+    "pat_row3": "Gluten",
+    "pat_foot": "Histamine · Gluten · Lactose · FODMAP"
   },
   "nebula": {
     "title": "Nebula | Trading Intelligence",
@@ -140,5 +156,37 @@
     "nav_markets": "Marchés",
     "nav_contact": "Contact",
     "footer_tagline": "Plateforme d'intelligence de trading. Un produit SELLUM Software Studio."
+  },
+  "cotacero": {
+    "title": "Cota Cero | Géologie, Ingénierie et Histoire",
+    "description": "Documentaires visuels explorant comment la géologie, le génie humain et le territoire façonnent le monde sous nos pieds.",
+    "hero_tag": "SÉRIE DOCUMENTAIRE · YOUTUBE & INSTAGRAM",
+    "hero_title": "Cota Cero",
+    "hero_sub": "Documentaires éditoriaux de géologie, d'ingénierie et d'histoire. Planches techniques, cartes et narration rigoureuse pour comprendre <strong>ce qui se joue sous nos pieds</strong>.",
+    "cta_youtube": "Voir sur YouTube",
+    "cta_instagram": "Suivre sur Instagram",
+    "nav_pillars": "Approche",
+    "nav_episodes": "Épisodes",
+    "nav_channels": "Chaînes",
+    "section_pillars_tag": "TROIS PILIERS",
+    "section_pillars_title": "Pas seulement ce qui arrive, mais pourquoi cela arrive.",
+    "section_pillars_desc": "Chaque épisode relie lois physiques, ouvrages humains et histoire du territoire sans remplissage.",
+    "pillar1_title": "Design naturel",
+    "pillar1_desc": "Bassins sédimentaires, aquifères et lois physiques expliqués comme des systèmes cohérents.",
+    "pillar1_metric": "Géologie & territoire",
+    "pillar2_title": "Génie humain",
+    "pillar2_desc": "Comment l'ingénierie a tiré parti de ces systèmes, des qanats médiévaux aux tunneliers.",
+    "pillar2_metric": "Technique & histoire",
+    "pillar3_title": "Conséquences",
+    "pillar3_desc": "Ce qui se produit techniquement et écologiquement lorsqu'on franchit une frontière souterraine.",
+    "pillar3_metric": "Impact réel",
+    "section_ep_tag": "ÉPISODE 001",
+    "section_ep_title": "Sous Madrid : 300 km de tunnels et un piège de sel",
+    "section_ep_desc": "Pourquoi la capitale a creusé des autoroutes à 60 mètres sans bouger un pavé, alors qu'un seul tunnel à l'est a provoqué 73 démolitions.",
+    "ep_badge": "27 MIN · SORTIE YOUTUBE",
+    "section_cta_tag": "CHAÎNES OFFICIELLES",
+    "section_cta_title": "La science du territoire en format éditorial.",
+    "section_cta_desc": "Épisodes complets sur YouTube et formats courts sur Instagram (@cotacero.doc).",
+    "footer_tagline": "Documentaires de géologie, d'ingénierie et d'histoire."
   }
 }
